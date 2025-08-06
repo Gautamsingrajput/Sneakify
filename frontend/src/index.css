@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+/* Glow around transparent PNG shape */
+.glow-on-transparent {
+  filter: drop-shadow(0 0 10px rgba(0, 123, 255, 0.6)) 
+          drop-shadow(0 0 20px rgba(0, 123, 255, 0.4))
+          drop-shadow(0 0 30px rgba(10, 124, 245, 0.5));
+}
+
+/* Smooth bounce animation */
+@keyframes bounceSlow {
+  0%, 100% {
+    transform: translateY(0);
+    animation-timing-function: ease-in-out;
+  }
+  50% {
+    transform: translateY(-10px);
+    animation-timing-function: ease-in-out;
+  }
+}
+
+.animate-bounce-slow {
+  animation: bounceSlow 2.2s infinite;
+}
+
+/* Hide scrollbar across all browsers */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
